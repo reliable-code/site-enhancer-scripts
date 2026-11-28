@@ -4,7 +4,7 @@
       "path": "specific/4pda.user.js",
       "name": "4pda enhancer",
       "description": "Fixing links, cleaning UI, smart scrolling with notifications",
-      "version": "1.0.79423565"
+      "version": "1.0.79587273"
     },
     {
       "path": "specific/asana.user.js",
@@ -40,7 +40,7 @@
       "path": "specific/telegram.user.js",
       "name": "Telegram messages filter",
       "description": "Hide messages by filter",
-      "version": "1.0.79423565"
+      "version": "1.0.79587273"
     }
   ]
 }

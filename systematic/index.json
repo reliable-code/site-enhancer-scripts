@@ -76,7 +76,7 @@
       "path": "systematic/ozon.user.js",
       "name": "Ozon enhancer",
       "description": "Hide product cards by filter, enhance product page, store price history & rating",
-      "version": "3.1.79595112"
+      "version": "3.1.79603239"
     },
     {
       "path": "systematic/pepper.user.js",
@@ -100,7 +100,7 @@
       "path": "systematic/reddit.user.js",
       "name": "Reddit comments filter",
       "description": "Hide comments by minimum likes",
-      "version": "1.0.79595112"
+      "version": "1.0.79603239"
     },
     {
       "path": "systematic/sima.user.js",

@@ -22,7 +22,7 @@
       "path": "systematic/habr.user.js",
       "name": "Habr comments filter",
       "description": "Hide comments by filter",
-      "version": "1.0.79603389"
+      "version": "1.0.79603648"
     },
     {
       "path": "systematic/hh.user.js",
@@ -82,7 +82,7 @@
       "path": "systematic/pepper.user.js",
       "name": "Pepper product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79603389"
+      "version": "1.0.79603648"
     },
     {
       "path": "systematic/perek.user.js",
@@ -100,7 +100,7 @@
       "path": "systematic/reddit.user.js",
       "name": "Reddit comments filter",
       "description": "Hide comments by minimum likes",
-      "version": "1.0.79603389"
+      "version": "1.0.79603648"
     },
     {
       "path": "systematic/sima.user.js",

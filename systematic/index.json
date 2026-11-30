@@ -100,7 +100,7 @@
       "path": "systematic/reddit.user.js",
       "name": "Reddit comments filter",
       "description": "Hide comments by minimum likes",
-      "version": "1.0.79603717"
+      "version": "1.0.79603746"
     },
     {
       "path": "systematic/sima.user.js",

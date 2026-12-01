@@ -4,13 +4,13 @@
       "path": "systematic/ali.user.js",
       "name": "Aliexpress product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79595112"
+      "version": "1.0.79613147"
     },
     {
       "path": "systematic/dgis.user.js",
       "name": "2gis reviews filter",
       "description": "Hide reviews by filter",
-      "version": "1.0.79595112"
+      "version": "1.0.79613147"
     },
     {
       "path": "systematic/dns.user.js",
@@ -76,13 +76,13 @@
       "path": "systematic/ozon.user.js",
       "name": "Ozon enhancer",
       "description": "Hide product cards by filter, enhance product page, store price history & rating",
-      "version": "3.1.79603239"
+      "version": "3.1.79613147"
     },
     {
       "path": "systematic/pepper.user.js",
       "name": "Pepper product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79603648"
+      "version": "1.0.79613147"
     },
     {
       "path": "systematic/perek.user.js",
@@ -94,7 +94,7 @@
       "path": "systematic/prodoc.user.js",
       "name": "Prodoc enhancer",
       "description": "Hide doctor cards by filter, enhance doctor page",
-      "version": "2.0.79595112"
+      "version": "2.0.79613147"
     },
     {
       "path": "systematic/reddit.user.js",
@@ -130,13 +130,13 @@
       "path": "systematic/wb.user.js",
       "name": "WB enhancer",
       "description": "Hide product cards by filter, store price history",
-      "version": "2.0.79595112"
+      "version": "2.0.79613147"
     },
     {
       "path": "systematic/yamaps.user.js",
       "name": "Yamaps reviews filter",
       "description": "Hide reviews by filter",
-      "version": "1.0.79595112"
+      "version": "1.0.79613147"
     },
     {
       "path": "systematic/yamkt.user.js",

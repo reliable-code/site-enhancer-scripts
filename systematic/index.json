@@ -4,7 +4,7 @@
       "path": "systematic/ali.user.js",
       "name": "Aliexpress product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79638625"
     },
     {
       "path": "systematic/dgis.user.js",
@@ -76,7 +76,7 @@
       "path": "systematic/ozon.user.js",
       "name": "Ozon enhancer",
       "description": "Hide product cards by filter, enhance product page, store price history & rating",
-      "version": "3.1.79620688"
+      "version": "3.1.79638625"
     },
     {
       "path": "systematic/pepper.user.js",
@@ -106,7 +106,7 @@
       "path": "systematic/sima.user.js",
       "name": "Sima-land enhancer",
       "description": "Hide product cards by filter, store price history",
-      "version": "1.0.79595112"
+      "version": "1.0.79638625"
     },
     {
       "path": "systematic/uteka.user.js",
@@ -118,7 +118,7 @@
       "path": "systematic/vkusv.user.js",
       "name": "Vkusv product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79638625"
     },
     {
       "path": "systematic/vseins.user.js",
@@ -130,7 +130,7 @@
       "path": "systematic/wb.user.js",
       "name": "WB enhancer",
       "description": "Hide product cards by filter, store price history",
-      "version": "2.0.79620688"
+      "version": "2.0.79638625"
     },
     {
       "path": "systematic/yamaps.user.js",

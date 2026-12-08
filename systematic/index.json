@@ -100,7 +100,7 @@
       "path": "systematic/pyat.user.js",
       "name": "Pyat product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79672930"
+      "version": "1.0.79674431"
     },
     {
       "path": "systematic/reddit.user.js",

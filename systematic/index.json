@@ -4,7 +4,7 @@
       "path": "systematic/ali.user.js",
       "name": "Aliexpress product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79639102"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/dgis.user.js",
@@ -16,7 +16,7 @@
       "path": "systematic/dns.user.js",
       "name": "DNS product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79639102"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/habr.user.js",
@@ -28,7 +28,7 @@
       "path": "systematic/hh.user.js",
       "name": "Hh enhancer",
       "description": "Hide vacancy cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/kinop.user.js",
@@ -52,19 +52,19 @@
       "path": "systematic/lenta.user.js",
       "name": "Lenta product cards filter",
       "description": "Remove product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/medgor.user.js",
       "name": "Medgor product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/mgmkt.user.js",
       "name": "MegaMarket product cards & offers filter",
       "description": "Hide product cards & offers by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/mgntmkt.user.js",
@@ -76,13 +76,13 @@
       "path": "systematic/ozon.user.js",
       "name": "Ozon enhancer",
       "description": "Hide product cards by filter, enhance product page, store price history & rating",
-      "version": "3.1.79639102"
+      "version": "3.1.79672930"
     },
     {
       "path": "systematic/pepper.user.js",
       "name": "Pepper product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/perek.user.js",
@@ -97,6 +97,12 @@
       "version": "2.0.79620688"
     },
     {
+      "path": "systematic/pyat.user.js",
+      "name": "Pyat product cards filter",
+      "description": "Hide product cards by filter",
+      "version": "1.0.79672930"
+    },
+    {
       "path": "systematic/reddit.user.js",
       "name": "Reddit comments filter",
       "description": "Hide comments by minimum likes",
@@ -106,19 +112,19 @@
       "path": "systematic/sima.user.js",
       "name": "Sima-land enhancer",
       "description": "Hide product cards by filter, store price history",
-      "version": "1.0.79639102"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/uteka.user.js",
       "name": "Uteka product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79620688"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/vkusv.user.js",
       "name": "Vkusv product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79638625"
+      "version": "1.0.79672930"
     },
     {
       "path": "systematic/vseins.user.js",
@@ -130,7 +136,7 @@
       "path": "systematic/wb.user.js",
       "name": "WB enhancer",
       "description": "Hide product cards by filter, store price history",
-      "version": "2.0.79639102"
+      "version": "2.0.79672930"
     },
     {
       "path": "systematic/yamaps.user.js",
@@ -142,7 +148,7 @@
       "path": "systematic/yamkt.user.js",
       "name": "Yamarket product cards filter",
       "description": "Hide product cards by filter",
-      "version": "1.0.79639102"
+      "version": "1.0.79672930"
     }
   ]
 }
